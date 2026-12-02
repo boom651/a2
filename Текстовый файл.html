@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Форсаж 2 | Skyline</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid red;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.red {
+    color: red;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: red;
+}
+
+.hero img {
+    width: 90%;
+    max-width: 900px;
+    border-radius: 12px;
+}
+
+section {
+    padding: 30px 7%;
+    text-align: center;
+}
+
+h2 {
+    color: red;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #171717;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card p {
+    font-size: 18px;
+}
+
+.description {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ФОРСАЖ <span class="red">2</span></h1>
+    <p>Скорость • Гонки • Skyline</p>
+
+    <nav>
+        <a href="#film">О фильме</a>
+        <a href="#car">Skyline</a>
+        <a href="#photos">Фотографии</a>
+    </nav>
+</header>
+
+<div class="hero" id="film">
+    <h2>2 FAST 2 FURIOUS</h2>
+
+    <p class="description">
+        Брайан О'Коннер возвращается в мир уличных гонок.
+        Майами, мощные автомобили и легендарный Nissan Skyline!
+    </p>
+
+    <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20Skyline%20-%202%20Fast%202%20Furious.JPG"
+        alt="Nissan Skyline из Форсаж 2">
+</div>
+
+<section id="car">
+    <h2>Легендарный Skyline R34</h2>
+
+    <p class="description">
+        Nissan Skyline GT-R R34 — одна из самых узнаваемых
+        машин в истории кино. Синий автомобиль Брайана
+        стал настоящей легендой среди фанатов.
+    </p>
+</section>
+
+<section id="photos">
+    <h2>Фотографии Skyline</h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20Skyline%20-%202%20Fast%202%20Furious.JPG"
+                alt="Skyline из фильма">
+            <p>Skyline из фильма</p>
+        </div>
+
+        <div class="card">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20SKYLINE%20GT-R%20%28GF-BNR34%29%20ver.2%20FAST%202%20FURIOUS%20%281%29.jpg"
+                alt="Nissan Skyline GT-R R34">
+            <p>Skyline GT-R R34</p>
+        </div>
+
+        <div class="card">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20SKYLINE%20GT-R%20%28GF-BNR34%29%20ver.2%20FAST%202%20FURIOUS%20%282%29.jpg"
+                alt="Skyline на выставке">
+            <p>Легенда японских гонок</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    Фан-сайт о фильме «Форсаж 2» 🏎️
+</footer>
+
+</body>
+</html>
